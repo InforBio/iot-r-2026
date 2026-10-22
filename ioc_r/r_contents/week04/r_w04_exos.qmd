@@ -171,12 +171,9 @@ table(de_res[["gene_category"]])
 ::: {.callout-note}
 **Ensembl Data Base**
 
-[Ensembl](http://www.ensembl.org/index.html)
-is a comprehensive genome database that provides detailed information on genes and
-their annotations across a wide range of species (humain, mouse, zebrafish, *etc.*).
-It integrates genomic data with tools like BioMart,
-making it easy to query and extract information such as gene names, coordinates, functions,
-and orthologs for research purposes.
+[Ensembl](https://www.ensembl.org) is a comprehensive genome database that provides detailed information on genes and their annotations across a wide range of species (human, mouse, zebrafish, *etc.*). Its BioMart tool makes it easy to query and extract information such as gene names, coordinates, functions, and orthologs. 
+
+Note that BioMart is not available on the new Ensembl platform launched in 2026: it remains accessible through the legacy releases (up to Ensembl 116), for example via the [Ensembl 115 archive](https://e115.ensembl.org/).
 :::
 
 9. A yeast gene annotation file was obtained from the Ensembl data base.
