@@ -167,8 +167,7 @@ What are the expected results?
 
 ## Logical Operators {.smaller}
 
-Element-wise comparison: NOT (`!`), AND (`&`), OR (`|`), *etc.*,
-returns logical values.
+NOT (`!`), AND (`&`), OR (`|`), *etc.*, returns logical values.
 
 ::: {.columns}
 ::: {.column}
