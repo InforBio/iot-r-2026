@@ -52,7 +52,7 @@ Observe your data file:
 - Is there a header line? 
 - What is the separator between columns?
 - Which character was used for decimal points?
-- Which character was used for missing data (between two seperators where there's no value)?
+- Which character was used for missing data (between two separators where there's no value)?
 
 :::{.callout-note title="Preview File"}
 You can preview the data file in different ways, such as:

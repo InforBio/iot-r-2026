@@ -32,7 +32,7 @@
 # - Is there a header line?
 # - What is the separator between columns?
 # - Which character was used for decimal points?
-# - Which character was used for missing data (between two seperators where there's no value)?
+# - Which character was used for missing data (between two separators where there's no value)?
 
 # 2. Import the `data_anonym_struc1_noise.csv` into RStudio, you can use either:
 # - the `read_csv2()` from the package {`readr`} (`?readr::read_csv2`), or
