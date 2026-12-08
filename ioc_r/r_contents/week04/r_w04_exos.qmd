@@ -1,7 +1,8 @@
 ---
 title: "Week 4 - Hands-On Examples"
 format: 
-  html: default
+  html:
+    code-fold: true
   # pdf: default
 date: "2025-11-25"
 date-format: " "
